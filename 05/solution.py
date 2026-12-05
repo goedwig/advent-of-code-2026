@@ -1,5 +1,5 @@
 import sys
-from functools import partial, cache
+from functools import partial
 from operator import mul
 
 sys.setrecursionlimit(15_000)
